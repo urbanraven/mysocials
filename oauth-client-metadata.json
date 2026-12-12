@@ -1,5 +1,5 @@
 {
-  "client_id": "https://urbanraven.github.io/mysocials-oauth/oauth-client-metadata.json",
+  "client_id": "https://urbanraven.github.io/mysocials/oauth-client-metadata.json",
   "application_type": "native",
   "client_name": "MySocials",
   "redirect_uris": [
