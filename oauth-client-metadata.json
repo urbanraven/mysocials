@@ -12,7 +12,7 @@
   "response_types": [
     "code"
   ],
-  "scope": "atproto",
+  "scope": "atproto repo:app.bsky.feed.post blob:*/*",
   "token_endpoint_auth_method": "none",
   "dpop_bound_access_tokens": true
 }
