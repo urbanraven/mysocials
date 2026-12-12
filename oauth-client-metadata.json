@@ -1,0 +1,18 @@
+{
+  "client_id": "https://urbanraven.github.io/mysocials-oauth/oauth-client-metadata.json",
+  "application_type": "native",
+  "client_name": "MySocials",
+  "redirect_uris": [
+    "io.github.urbanraven:/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "scope": "atproto",
+  "token_endpoint_auth_method": "none",
+  "dpop_bound_access_tokens": true
+}
